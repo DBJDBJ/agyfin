@@ -1,14 +1,14 @@
-> 2025-10-23 DBJ : FinAgy - Autonomous Financial Research Agent
+> 2025-10-23 DBJ : AgyFin - Autonomous Financial Research Agent
 >
 > 2025-10-23 DBJ : Now fully functional with Alpha Vantage API integration! 🎯
 
-# FinAgy
+# AgyFin
 
-FinAgy is an autonomous financial research agent that thinks, plans, and learns as it works. It performs analysis using task planning, self-reflection, and real-time market data. Think Claude Code, but built specifically for financial research.
+AgyFin is an autonomous financial research agent that thinks, plans, and learns as it works. It performs analysis using task planning, self-reflection, and real-time market data. Think Claude Code, but built specifically for financial research.
 
 ## Overview
 
-FinAgy takes complex financial questions and turns them into clear, step-by-step research plans. It runs those tasks using live market data, checks its own work, and refines the results until it has a confident, data-backed answer.  
+AgyFin takes complex financial questions and turns them into clear, step-by-step research plans. It runs those tasks using live market data, checks its own work, and refines the results until it has a confident, data-backed answer.
 
 It's not supposed to be just another chatbot.  It's supposed to be an agent that plans ahead, verifies its progress, and keeps iterating until the job is done.
 
@@ -29,8 +29,8 @@ It's not supposed to be just another chatbot.  It's supposed to be an agent that
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/dbjharmony/finagy.git
-cd finagy
+git clone https://github.com/DBJDBJ/agyfin.git
+cd agyfin
 ```
 
 2. Install dependencies with uv:
@@ -50,20 +50,20 @@ cp env.example .env
 
 ### Usage
 
-Run FinAgy in interactive mode:
+Run AgyFin in interactive mode:
 ```bash
-uv run finagy-agent
+uv run agyfin-agent
 ```
 
 ### Example Queries
 
-Try asking FinAgy questions like:
+Try asking AgyFin questions like:
 - "What was Apple's revenue growth over the last 4 quarters?"
 - "Compare Microsoft and Google's operating margins for 2023"
 - "Analyze Tesla's cash flow trends over the past year"
 - "What is Amazon's debt-to-equity ratio based on recent financials?"
 
-FinAgy will automatically:
+AgyFin will automatically:
 1. Break down your question into research tasks
 2. Fetch the necessary financial data
 3. Perform calculations and analysis
@@ -71,7 +71,7 @@ FinAgy will automatically:
 
 ## Architecture
 
-FinAgy uses a multi-agent architecture with specialized components:
+AgyFin uses a multi-agent architecture with specialized components:
 
 - **Planning Agent**: Analyzes queries and creates structured task lists
 - **Action Agent**: Selects appropriate tools and executes research steps
@@ -81,14 +81,14 @@ FinAgy uses a multi-agent architecture with specialized components:
 ## Project Structure
 
 ```
-finagy/
+agyfin/
 ├── src/
-│   ├── finagy/
+│   ├── agyfin/
 │   │   ├── agent.py      # Main agent orchestration logic
 │   │   ├── model.py      # LLM interface
 │   │   ├── tools.py      # Financial data tools
 │   │   ├── prompts.py    # System prompts for each component
-│   │   ├── schemas.py    # Pydantic models
+│   │   ├── schemas.py    # Pydantic model
 │   │   ├── utils/        # Utility functions
 │   │   └── cli.py        # CLI entry point
 ├── pyproject.toml
@@ -97,10 +97,10 @@ finagy/
 
 ## Configuration
 
-FinAgy supports configuration via the `Agent` class initialization:
+AgyFin supports configuration via the `Agent` class initialization:
 
 ```python
-from finagy.agent import Agent
+from agyfin.agent import Agent
 
 agent = Agent(
     max_steps=20,              # Global safety limit

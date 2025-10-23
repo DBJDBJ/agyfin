@@ -1,4 +1,4 @@
-from finagy.utils.ui import UI
+from agyfin.utils.ui import UI
 
 
 class Logger:

@@ -1,8 +1,8 @@
 from langchain.tools import tool
 from typing import Optional, Literal, List
 from pydantic import BaseModel, Field
-from finagy.tools.api import call_api
-from finagy.tools.constants import (
+from agyfin.tools.api import call_api
+from agyfin.tools.constants import (
     ITEMS_10K_MAP,
     ITEMS_10Q_MAP,
     ITEMS_8K_MAP,

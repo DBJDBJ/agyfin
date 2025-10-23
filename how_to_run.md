@@ -1,6 +1,6 @@
-# How to Run FinAgy
+# How to Run AgyFin
 
-FinAgy is an autonomous financial research agent that performs deep analysis using task planning, introspection, and real-time market data. This guide shows you how to run it in Cursor.
+AgyFin is an autonomous financial research agent that performs deep analysis using task planning, introspection, and real-time market data. This guide shows you how to run it in Cursor.
 
 ## Prerequisites
 
@@ -30,27 +30,27 @@ FinAgy is an autonomous financial research agent that performs deep analysis usi
    - **OpenAI**: Get from https://platform.openai.com/api-keys
    - **Alpha Vantage**: Get free key from https://www.alphavantage.co/support/#api-key
 
-## Running FinAgy
+## Running AgyFin
 
 ### Option 1: Command Line Queries (Recommended for Cursor)
 
-Use the `run_finagy.py` script for specific queries:
+Use the `run_agyfin.py` script for specific queries:
 
 ```bash
-python3 run_finagy.py "your question here"
+python3 run_agyfin.py "your question here"
 ```
 
 **Examples:**
 ```bash
-python3 run_finagy.py "What is Apple's current market cap?"
-python3 run_finagy.py "Compare Tesla and Ford's P/E ratios"
-python3 run_finagy.py "Show me Microsoft's latest quarterly earnings"
-python3 run_finagy.py "What is Amazon's debt-to-equity ratio?"
+python3 run_agyfin.py "What is Apple's current market cap?"
+python3 run_agyfin.py "Compare Tesla and Ford's P/E ratios"
+python3 run_agyfin.py "Show me Microsoft's latest quarterly earnings"
+python3 run_agyfin.py "What is Amazon's debt-to-equity ratio?"
 ```
 
 **Help:**
 ```bash
-python3 run_finagy.py
+python3 run_agyfin.py
 ```
 
 ### Option 2: Interactive Mode
@@ -58,12 +58,12 @@ python3 run_finagy.py
 For a full interactive session (requires proper terminal):
 
 ```bash
-PYTHONPATH=/Users/dusanjovanovic/Code/acceletores/dexter/src python3 -m finagy.cli
+PYTHONPATH=/Users/dusanjovanovic/Code/acceletores/dexter/src python3 -m agyfin.cli
 ```
 
 ## What You Can Ask
 
-FinAgy can handle various financial research queries:
+AgyFin can handle various financial research queries:
 
 ### Market Data
 - "What is [Company]'s current market cap?"
@@ -87,7 +87,7 @@ FinAgy can handle various financial research queries:
 
 ## How It Works
 
-FinAgy automatically:
+AgyFin automatically:
 
 1. **Plans** - Breaks down your question into structured research tasks
 2. **Executes** - Fetches data from Alpha Vantage API
@@ -168,4 +168,4 @@ Dexter uses a multi-agent architecture:
 
 ---
 
-**Ready to start?** Try: `python3 run_finagy.py "What is Apple's current market cap?"`
+**Ready to start?** Try: `python3 run_agyfin.py "What is Apple's current market cap?"`

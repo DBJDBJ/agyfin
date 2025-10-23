@@ -3,8 +3,8 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-from finagy.agent import Agent
-from finagy.utils.intro import print_intro
+from agyfin.agent import Agent
+from agyfin.utils.intro import print_intro
 from prompt_toolkit import PromptSession
 from prompt_toolkit.history import InMemoryHistory
 

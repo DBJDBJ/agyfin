@@ -2,18 +2,18 @@ from typing import List
 
 from langchain_core.messages import AIMessage
 
-from finagy.model import call_llm
-from finagy.prompts import (
+from agyfin.model import call_llm
+from agyfin.prompts import (
     ACTION_SYSTEM_PROMPT,
     get_answer_system_prompt,
     PLANNING_SYSTEM_PROMPT,
     get_tool_args_system_prompt,
     VALIDATION_SYSTEM_PROMPT,
 )
-from finagy.schemas import Answer, IsDone, OptimizedToolArgs, Task, TaskList
-from finagy.tools import TOOLS
-from finagy.utils.logger import Logger
-from finagy.utils.ui import show_progress
+from agyfin.schemas import Answer, IsDone, OptimizedToolArgs, Task, TaskList
+from agyfin.tools import TOOLS
+from agyfin.utils.logger import Logger
+from agyfin.utils.ui import show_progress
 
 
 class Agent:

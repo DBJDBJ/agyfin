@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Simple script to run FinAgy queries from the command line.
-Usage: python3 run_finagy.py "your question here"
+Simple script to run AgyFin queries from the command line.
+Usage: python3 run_agyfin.py "your question here"
 """
 
 import os
@@ -13,15 +13,15 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 from dotenv import load_dotenv
 load_dotenv()
 
-from finagy.agent import Agent
+from agyfin.agent import Agent
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python3 run_finagy.py 'your question here'")
+        print("Usage: python3 run_agyfin.py 'your question here'")
         print("\nExample queries:")
-        print("  python3 run_finagy.py \"What is Apple's current market cap?\"")
-        print("  python3 run_finagy.py \"Compare Tesla and Ford's P/E ratios\"")
-        print("  python3 run_finagy.py \"Show me Microsoft's latest quarterly earnings\"")
+        print("  python3 run_agyfin.py \"What is Apple's current market cap?\"")
+        print("  python3 run_agyfin.py \"Compare Tesla and Ford's P/E ratios\"")
+        print("  python3 run_agyfin.py \"Show me Microsoft's latest quarterly earnings\"")
         return
     
     query = " ".join(sys.argv[1:])
