@@ -1,0 +1,25 @@
+
+// dbj@dbj.org crated
+// Install "Dev Containers" extension (ms-vscode-remote.remote-containers)
+// Create .devcontainer/devcontainer.json in your project
+{
+  // "name" sets the container name. 
+   "name": "fynagy_dev", 
+  // "image": "python:latest",
+  "image": "py-with-node-npm-uv:latest",
+  // the folder inside container with this name
+  "workspaceFolder": "/fynagy",
+  // Iwant to be root when I enter, so I need no sudo
+  "containerUser": "root",
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/fynagy,type=bind"
+  ],
+  // default is 'workspace'
+  // must do
+  // Rebuild: Command Palette → "Dev Containers: Rebuild Container"
+  "postCreateCommand": "mkdir -p /fynagy"
+}
+
+// Or attach to running container
+// docker run -d --name mydev mydevenv:nodejs sleep infinity
+// VSCode: Command Palette → "Attach to Running Container"
